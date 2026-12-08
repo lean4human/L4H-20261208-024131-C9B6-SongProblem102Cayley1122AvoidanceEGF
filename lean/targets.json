@@ -24,6 +24,30 @@
           "value": "将闭式级数的 n 次系数乘以 n!，即可得到该长度的规避计数。由引理 2.5，此指数生成函数在同构意义下确定规避 1122 的线序组合种。"
         }
       },
+      "review": {
+        "boundary_cases": "The unique empty word lies at n=k=0 and contributes 1/0!=1. The denominator has x-constant coefficient 1. The numerator x forces the integrated series and the exponential argument to have x-constant coefficient 0, so the right side has constant 1. For n<4, an increasing map from Fin 4 to Fin n cannot exist.",
+        "correspondence": {
+          "conclusion": "The coefficient of x^n is the 1122-avoider count divided by n!, and the displayed integral-exponential closed series has the same coefficients in every degree.",
+          "correspondence": "Fin n represents [n], and choosing k with a surjective Fin n → Fin k represents exactly its used initial alphabet. For each increasing pair of pattern positions, the two predicates enforce the inequalities and equalities from Definition 2.2. Nat.card then counts exactly the avoiders. The Lean formula normalizes by n!, takes the unit inverse before coefficientwise integration, and substitutes the result times 1−x/2 into the formal exponential.",
+          "definitions": "Definitions 2.1–2.2 specify packed positive letters and preservation of order and ties in scattered increasing positions. Adding one to Fin indices identifies the alphabets and positions. The pattern in Lean is [0,0,1,1]. The formal integral is evaluation of a polynomial primitive at 1 minus evaluation at 0.",
+          "hypotheses": "For every natural n, count surjections from Fin n to the initial alphabet Fin k for natural k, restricted by 1122 avoidance. Surjectivity gives k ≤ n, so the subtype is finite. The equality is in ℚ[[x]], with the formal inverse first taken over ℚ[u][[x]].",
+          "reviewer": "site-review--TrzA1BOaJLaQ4Kg2JHanPSY6bMPD84151y8Oo1JynI",
+          "scope": "Cay(1122), the 1122 component of Problem 10.2, including every n≥0 and summed over every alphabet size. By Lemma 2.5 its EGF determines the linear-order species up to isomorphism. The companion patterns, analytic integral evaluation and convergence radius are outside the frozen formal equality.",
+          "source_statement": "Song v1, §10.2, p. 21 asks “Determine Cay(1122), Cay(1221) and Cay(1212).” The frozen README explicitly records the 1122 component as the all-degree formal EGF identity supplied by the pinned solution."
+        },
+        "dependencies": "The exact frozen file imports Mathlib. Lean 4.35.0 with Mathlib 56a005855ea17e0b0958f73ec801ae140b0a1679 locally checks the equality and its proof adapter against TrureTuring e06a13acafb2078b0f9de23b9d7aeb845b287ea0.",
+        "domains": "For every natural n, count surjections from Fin n to the initial alphabet Fin k for natural k, restricted by 1122 avoidance. Surjectivity gives k ≤ n, so the subtype is finite. The equality is in ℚ[[x]], with the formal inverse first taken over ℚ[u][[x]].",
+        "evidence": {
+          "audit_sha256": "3b705969bdf87cb70141bcd6a6ddd7bd05d4b78172708fda213516693276a698",
+          "owner_pull_request": 1,
+          "proposal_sha256": "d8d038b15750e57dd352301ada12e186365248dbe48b3fe1006bb2455d3d85e0"
+        },
+        "nonvacuity": "At every length the increasing word with k=n is surjective and avoids the repeated-letter pattern. In degree zero the empty surjection supplies the sole word.",
+        "preparer": "site-publication-8608a62a556e6047add3bd38f4e9d8e5eababd39",
+        "reviewer": "site-review--TrzA1BOaJLaQ4Kg2JHanPSY6bMPD84151y8Oo1JynI",
+        "source_sha256": "d1a007b140fe0b9679c4dc364070baaa2b06f7d0fa2f4d0e49eadbb68d117803",
+        "target_digest": "d85c51f644de8546da3706604838bd282e3fe370beb0c59632c7bb5807e980ef"
+      },
       "source": {
         "authors": [
           "Sebastian Song"
@@ -34,7 +58,7 @@
         "revision": "8608a62a556e6047add3bd38f4e9d8e5eababd39",
         "sha256": "d1a007b140fe0b9679c4dc364070baaa2b06f7d0fa2f4d0e49eadbb68d117803"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "d85c51f644de8546da3706604838bd282e3fe370beb0c59632c7bb5807e980ef"
     }
   }
