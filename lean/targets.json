@@ -9,5 +9,33 @@
   "harness_revision": "e23bd358a985e46c85333ec5d51cdba90b7c58e2",
   "repository": "lean4human/L4H-20261208-024131-C9B6-SongProblem102Cayley1122AvoidanceEGF",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Determine the exponential generating function of the linear-order species $\\operatorname{Cay}(1122)$ in Song’s Problem 10.2. If $c_n$ denotes the number of length-$n$ Cayley words avoiding $1122$, prove the following identity in $\\mathbb Q[[x]]$ for all degrees, including degree zero.\n\n$$\n\\sum_{n\\ge0} c_n\\frac{x^n}{n!}\n=\\frac12\\left(1+\\frac{1}{1-x}\\exp\\left((1-x/2)\\int_0^1\n  \\frac{x\\,du}{1-x-x^2u(1-u)}\\right)\\right).\n$$",
+          "title": "Song’s Problem 10.2 for 1122-avoiding Cayley permutations",
+          "value": "The closed series determines every avoidance count by multiplying its degree-n coefficient by n!. By Lemma 2.5 the resulting series determines the 1122-avoidance linear-order species up to isomorphism."
+        },
+        "zh": {
+          "statement": "确定 Song 问题 10.2 中线序组合种 $\\operatorname{Cay}(1122)$ 的指数生成函数。设 $c_n$ 是长度为 $n$ 且规避 $1122$ 的凯莱词数。证明下式在 $\\mathbb Q[[x]]$ 中成立，涵盖包括零次项在内的所有次数。\n\n$$\n\\sum_{n\\ge0} c_n\\frac{x^n}{n!}\n=\\frac12\\left(1+\\frac{1}{1-x}\\exp\\left((1-x/2)\\int_0^1\n  \\frac{x\\,du}{1-x-x^2u(1-u)}\\right)\\right).\n$$",
+          "title": "Song 问题 10.2 中规避 1122 的凯莱排列",
+          "value": "将闭式级数的 n 次系数乘以 n!，即可得到该长度的规避计数。由引理 2.5，此指数生成函数在同构意义下确定规避 1122 的线序组合种。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Sebastian Song"
+        ],
+        "locator": "arXiv:2612.04388v1, §10.2, Problem 10.2 (printed p. 21), Cay(1122) only. Definitions 2.1–2.2 and Lemma 2.5 give the interpretation.",
+        "path": "README.md",
+        "prior_credit": "Sebastian Song posed Problem 10.2 and reported the length-five count in Remark 8.6. The trureturing contributors established the 1122 formal EGF for every length, including zero, in Song1122.avoidanceEGF_eq_paperEGF. The fixed source is e06a13acafb2078b0f9de23b9d7aeb845b287ea0. The Lean result was introduced by ElonSG in cd2e747feed058aa446605244767a215d82a5ad0.",
+        "revision": "8608a62a556e6047add3bd38f4e9d8e5eababd39",
+        "sha256": "d1a007b140fe0b9679c4dc364070baaa2b06f7d0fa2f4d0e49eadbb68d117803"
+      },
+      "state": "preparing",
+      "target_digest": "d85c51f644de8546da3706604838bd282e3fe370beb0c59632c7bb5807e980ef"
+    }
+  }
 }
