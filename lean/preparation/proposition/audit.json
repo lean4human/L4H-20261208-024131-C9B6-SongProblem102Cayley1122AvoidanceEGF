@@ -1,0 +1,73 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The unique empty word lies at n=k=0 and contributes 1/0!=1. The denominator has x-constant coefficient 1. The numerator x forces the integrated series and the exponential argument to have x-constant coefficient 0, so the right side has constant 1. For n<4, an increasing map from Fin 4 to Fin n cannot exist.",
+      "clause": "initial-alphabet",
+      "conclusion": "Nat.card counts the qualifying words once each, including the empty word.",
+      "definitions": "Every alphabet letter is hit, so the initial alphabet and its size agree.",
+      "dependencies": "The exact frozen file imports Mathlib. Lean 4.35.0 with Mathlib 56a005855ea17e0b0958f73ec801ae140b0a1679 locally checks the equality and its proof adapter against TrureTuring e06a13acafb2078b0f9de23b9d7aeb845b287ea0.",
+      "hypotheses": "Surjectivity is required of each word and implies k≤n.",
+      "nonvacuity": "At every length the increasing word with k=n is surjective and avoids the repeated-letter pattern. In degree zero the empty surjection supplies the sole word.",
+      "quantifiers": "For each n, the dependent sum ranges over all natural k and all Fin n → Fin k.",
+      "scope_and_credit": "Cay(1122), the 1122 component of Problem 10.2, including every n≥0 and summed over every alphabet size. By Lemma 2.5 its EGF determines the linear-order species up to isomorphism. The companion patterns, analytic integral evaluation and convergence radius are outside the frozen formal equality. Sebastian Song posed Problem 10.2 in arXiv:2612.04388v1, §10.2, p. 21, and gave the length-five count 520 in Remark 8.6. TrureTuring contributors proved the all-degree formal 1122 EGF. ElonSG introduced the Lean endpoint in cd2e747feed058aa446605244767a215d82a5ad0.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The unique empty word lies at n=k=0 and contributes 1/0!=1. The denominator has x-constant coefficient 1. The numerator x forces the integrated series and the exponential argument to have x-constant coefficient 0, so the right side has constant 1. For n<4, an increasing map from Fin 4 to Fin n cannot exist.",
+      "clause": "scattered-1122",
+      "conclusion": "A word is excluded precisely when it has a scattered a,a,b,b with a<b.",
+      "definitions": "StrictMono gives increasing positions. The ties and order are those of [0,0,1,1].",
+      "dependencies": "The exact frozen file imports Mathlib. Lean 4.35.0 with Mathlib 56a005855ea17e0b0958f73ec801ae140b0a1679 locally checks the equality and its proof adapter against TrureTuring e06a13acafb2078b0f9de23b9d7aeb845b287ea0.",
+      "hypotheses": "The avoidance count uses the negation of this occurrence predicate.",
+      "nonvacuity": "At every length the increasing word with k=n is surjective and avoids the repeated-letter pattern. In degree zero the empty surjection supplies the sole word.",
+      "quantifiers": "There are four positions and all pairs i<j among them are compared.",
+      "scope_and_credit": "Cay(1122), the 1122 component of Problem 10.2, including every n≥0 and summed over every alphabet size. By Lemma 2.5 its EGF determines the linear-order species up to isomorphism. The companion patterns, analytic integral evaluation and convergence radius are outside the frozen formal equality. Sebastian Song posed Problem 10.2 in arXiv:2612.04388v1, §10.2, p. 21, and gave the length-five count 520 in Remark 8.6. TrureTuring contributors proved the all-degree formal 1122 EGF. ElonSG introduced the Lean endpoint in cd2e747feed058aa446605244767a215d82a5ad0.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The unique empty word lies at n=k=0 and contributes 1/0!=1. The denominator has x-constant coefficient 1. The numerator x forces the integrated series and the exponential argument to have x-constant coefficient 0, so the right side has constant 1. For n<4, an increasing map from Fin 4 to Fin n cannot exist.",
+      "clause": "factorial-normalization",
+      "conclusion": "The left side is the exponential generating series for the finite species counts.",
+      "definitions": "The coefficient is a rational cast of the cardinality divided by n.factorial.",
+      "dependencies": "The exact frozen file imports Mathlib. Lean 4.35.0 with Mathlib 56a005855ea17e0b0958f73ec801ae140b0a1679 locally checks the equality and its proof adapter against TrureTuring e06a13acafb2078b0f9de23b9d7aeb845b287ea0.",
+      "hypotheses": "n! is positive and hence a valid denominator over ℚ.",
+      "nonvacuity": "At every length the increasing word with k=n is surjective and avoids the repeated-letter pattern. In degree zero the empty surjection supplies the sole word.",
+      "quantifiers": "PowerSeries.mk specifies one coefficient for every n∈ℕ.",
+      "scope_and_credit": "Cay(1122), the 1122 component of Problem 10.2, including every n≥0 and summed over every alphabet size. By Lemma 2.5 its EGF determines the linear-order species up to isomorphism. The companion patterns, analytic integral evaluation and convergence radius are outside the frozen formal equality. Sebastian Song posed Problem 10.2 in arXiv:2612.04388v1, §10.2, p. 21, and gave the length-five count 520 in Remark 8.6. TrureTuring contributors proved the all-degree formal 1122 EGF. ElonSG introduced the Lean endpoint in cd2e747feed058aa446605244767a215d82a5ad0.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The unique empty word lies at n=k=0 and contributes 1/0!=1. The denominator has x-constant coefficient 1. The numerator x forces the integrated series and the exponential argument to have x-constant coefficient 0, so the right side has constant 1. For n<4, an increasing map from Fin 4 to Fin n cannot exist.",
+      "clause": "coefficientwise-integral",
+      "conclusion": "The output coefficients of the integral are rational.",
+      "definitions": "The primitive maps a u^m to (a/(m+1))u^(m+1), then evaluation gives a/(m+1).",
+      "dependencies": "The exact frozen file imports Mathlib. Lean 4.35.0 with Mathlib 56a005855ea17e0b0958f73ec801ae140b0a1679 locally checks the equality and its proof adapter against TrureTuring e06a13acafb2078b0f9de23b9d7aeb845b287ea0.",
+      "hypotheses": "The reciprocal is formed in ℚ[u][[x]] with unit x-constant coefficient.",
+      "nonvacuity": "At every length the increasing word with k=n is surjective and avoids the repeated-letter pattern. In degree zero the empty surjection supplies the sole word.",
+      "quantifiers": "Each polynomial coefficient in u is integrated from 0 to 1.",
+      "scope_and_credit": "Cay(1122), the 1122 component of Problem 10.2, including every n≥0 and summed over every alphabet size. By Lemma 2.5 its EGF determines the linear-order species up to isomorphism. The companion patterns, analytic integral evaluation and convergence radius are outside the frozen formal equality. Sebastian Song posed Problem 10.2 in arXiv:2612.04388v1, §10.2, p. 21, and gave the length-five count 520 in Remark 8.6. TrureTuring contributors proved the all-degree formal 1122 EGF. ElonSG introduced the Lean endpoint in cd2e747feed058aa446605244767a215d82a5ad0.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The unique empty word lies at n=k=0 and contributes 1/0!=1. The denominator has x-constant coefficient 1. The numerator x forces the integrated series and the exponential argument to have x-constant coefficient 0, so the right side has constant 1. For n<4, an increasing map from Fin 4 to Fin n cannot exist.",
+      "clause": "exponential-identity",
+      "conclusion": "The equality realizes the full predicted 1122 EGF and determines its linear-order species.",
+      "definitions": "The integrand is x/(1−x−x²u(1−u)); the prefactors are 1−x/2, (1−x)⁻¹, and the exterior 1/2.",
+      "dependencies": "The exact frozen file imports Mathlib. Lean 4.35.0 with Mathlib 56a005855ea17e0b0958f73ec801ae140b0a1679 locally checks the equality and its proof adapter against TrureTuring e06a13acafb2078b0f9de23b9d7aeb845b287ea0.",
+      "hypotheses": "The integrated series has zero x-constant coefficient, so the formal exponential substitution is defined.",
+      "nonvacuity": "At every length the increasing word with k=n is surjective and avoids the repeated-letter pattern. In degree zero the empty surjection supplies the sole word.",
+      "quantifiers": "The proposition is equality of both entire rational formal series, hence includes degree 0.",
+      "scope_and_credit": "Cay(1122), the 1122 component of Problem 10.2, including every n≥0 and summed over every alphabet size. By Lemma 2.5 its EGF determines the linear-order species up to isomorphism. The companion patterns, analytic integral evaluation and convergence radius are outside the frozen formal equality. Sebastian Song posed Problem 10.2 in arXiv:2612.04388v1, §10.2, p. 21, and gave the length-five count 520 in Remark 8.6. TrureTuring contributors proved the all-degree formal 1122 EGF. ElonSG introduced the Lean endpoint in cd2e747feed058aa446605244767a215d82a5ad0.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "d8d038b15750e57dd352301ada12e186365248dbe48b3fe1006bb2455d3d85e0",
+  "repository": "lean4human/L4H-20261208-024131-C9B6-SongProblem102Cayley1122AvoidanceEGF",
+  "reviewer_operation": "site-review--TrzA1BOaJLaQ4Kg2JHanPSY6bMPD84151y8Oo1JynI",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Song v1, §10.2, p. 21 asks “Determine Cay(1122), Cay(1221) and Cay(1212).” The frozen README explicitly records the 1122 component as the all-degree formal EGF identity supplied by the pinned solution. Fin n represents [n], and choosing k with a surjective Fin n → Fin k represents exactly its used initial alphabet. For each increasing pair of pattern positions, the two predicates enforce the inequalities and equalities from Definition 2.2. Nat.card then counts exactly the avoiders. The Lean formula normalizes by n!, takes the unit inverse before coefficientwise integration, and substitutes the result times 1−x/2 into the formal exponential. The unique empty word lies at n=k=0 and contributes 1/0!=1. The denominator has x-constant coefficient 1. The numerator x forces the integrated series and the exponential argument to have x-constant coefficient 0, so the right side has constant 1. For n<4, an increasing map from Fin 4 to Fin n cannot exist. Cay(1122), the 1122 component of Problem 10.2, including every n≥0 and summed over every alphabet size. By Lemma 2.5 its EGF determines the linear-order species up to isomorphism. The companion patterns, analytic integral evaluation and convergence radius are outside the frozen formal equality. Sebastian Song posed Problem 10.2 in arXiv:2612.04388v1, §10.2, p. 21, and gave the length-five count 520 in Remark 8.6. TrureTuring contributors proved the all-degree formal 1122 EGF. ElonSG introduced the Lean endpoint in cd2e747feed058aa446605244767a215d82a5ad0.",
+  "source_digest": "d1a007b140fe0b9679c4dc364070baaa2b06f7d0fa2f4d0e49eadbb68d117803",
+  "target_id": "proposition"
+}
